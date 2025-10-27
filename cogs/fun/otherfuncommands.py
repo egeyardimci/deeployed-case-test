@@ -13,8 +13,10 @@ class Fun(commands.Cog):
     @commands.command()
     async def joke(self, ctx):
         select_joke = random.choice([
-            "joke1",
-            "joke2"
+            "HAHA good joke",
+            "SOOO good joke",
+            "LOL good joke",
+            "ROFL good joke",
         ])
         logger.info(f"Joke command used by {ctx.author} in {ctx.guild.name if ctx.guild else 'DM'}")
         await ctx.send(select_joke)
